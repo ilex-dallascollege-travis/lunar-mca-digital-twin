@@ -1,0 +1,20 @@
+name: Mission Requirements & FSW CI
+
+on: [push, pull_request]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install pytest
+        run: pip install pytest
+      - name: Run Requirements Verification Matrix (Python)
+        run: python -m pytest -v
+      - name: Build & Verify Flight Software FSM (C++17)
+        run: |
+          g++ -std=c++17 src/fsw/main.cpp -o fsw_sim
+          ./fsw_sim

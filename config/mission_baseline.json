@@ -1,0 +1,42 @@
+{
+  "mission_name": "Artemis-Class South Pole Crater Explorer",
+  "landing_latitude_deg": -85.0,
+  "mission_duration_days": 14,
+  "mass": {
+    "payload_kg": 15.0,
+    "avionics_kg": 8.5,
+    "structure_kg": 22.0,
+    "power_sys_kg": 14.0,
+    "thermal_sys_kg": 6.5,
+    "propulsion_dry_kg": 12.0,
+    "nasa_dry_mass_margin": 0.30,
+    "delta_v_m_s": 2100.0,
+    "isp_s": 315.0
+  },
+  "geometry": {
+    "lander_footprint_diameter_m": 2.4,
+    "surface_area_m2": 6.5,
+    "max_allowable_slope_deg": 10.0
+  },
+  "power": {
+    "nominal_load_w": 85.0,
+    "safe_mode_load_w": 25.0,
+    "shadow_duration_hr": 72.0,
+    "battery_dod": 0.80,
+    "battery_efficiency": 0.90,
+    "solar_flux_w_m2": 1361.0,
+    "solar_cell_efficiency": 0.28,
+    "sun_incidence_deg": 75.0
+  },
+  "comms": {
+    "distance_km": 384400.0,
+    "frequency_ghz": 8.4,
+    "tx_power_w": 15.0,
+    "tx_antenna_gain_dbi": 18.0,
+    "rx_antenna_gain_dbi": 68.0,
+    "system_losses_db": 3.5,
+    "data_rate_bps": 250000.0,
+    "system_noise_temp_k": 135.0,
+    "required_eb_n0_db": 4.5
+  }
+}
